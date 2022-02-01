@@ -48,7 +48,7 @@ sudo apt-get install nfs-server
 
 sudo nano /etc/exports 
 
-	 `/var/lib/docker/volumes/app/_data *(rw,sync,subtree_check)`
+	 /var/lib/docker/volumes/app/_data *(rw,sync,subtree_check)
 
 sudo exportfs -ar
 
