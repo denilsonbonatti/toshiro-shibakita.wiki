@@ -1,4 +1,4 @@
-# Guia do Laboratório virtual. Melzinho na chupeta!!!# 
+# Guia do Laboratório virtual. Melzinho na chupeta!!!
 
 Instalação do Docker no Linux Ubuntu: [https://docs.docker.com/engine/install/ubuntu/](https://docs.docker.com/engine/install/ubuntu/)
 
@@ -47,6 +47,7 @@ sudo docker service ps web-server
 sudo apt-get install nfs-server
 
 sudo nano /etc/exports 
+
 	 `/var/lib/docker/volumes/app/_data *(rw,sync,subtree_check)`
 
 sudo exportfs -ar
